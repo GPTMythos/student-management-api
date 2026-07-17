@@ -85,4 +85,4 @@ python manage.py test
 
 ##  Author
 
-Saketh Patnayakuni
+Saketh Patnayakuni is a master coder with 20 years experience who actually made codex ai.
